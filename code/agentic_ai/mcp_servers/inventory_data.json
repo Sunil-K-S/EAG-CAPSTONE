@@ -1,0 +1,173 @@
+[
+  {
+    "id": "prod_001",
+    "name": "Birthday Party Decorations Set",
+    "category": "Party Supplies",
+    "tags": [
+      "birthday",
+      "party",
+      "celebration",
+      "decorations"
+    ],
+    "description": "Complete birthday party decoration kit with balloons, banners, and tableware",
+    "price": 29.99,
+    "stock": 50,
+    "age_group": "all",
+    "occasion": "birthday",
+    "attributes": {
+      "color": "multicolor",
+      "material": "plastic/paper",
+      "pieces": 45
+    }
+  },
+  {
+    "id": "prod_002",
+    "name": "Kids Birthday Cake Kit",
+    "category": "Baking",
+    "tags": [
+      "birthday",
+      "cake",
+      "baking",
+      "kids"
+    ],
+    "description": "Easy-to-use birthday cake baking kit with mix, frosting, and decorations",
+    "price": 19.99,
+    "stock": 30,
+    "age_group": "kids",
+    "occasion": "birthday",
+    "attributes": {
+      "servings": 12,
+      "difficulty": "easy",
+      "allergen_free": false
+    }
+  },
+  {
+    "id": "prod_003",
+    "name": "Birthday Gift Wrapping Paper",
+    "category": "Gift Supplies",
+    "tags": [
+      "birthday",
+      "gift",
+      "wrapping",
+      "paper"
+    ],
+    "description": "Colorful birthday-themed gift wrapping paper with ribbons and bows",
+    "price": 8.99,
+    "stock": 100,
+    "age_group": "all",
+    "occasion": "birthday",
+    "attributes": {
+      "size": "20x30 inches",
+      "sheets": 10,
+      "pattern": "birthday balloons"
+    }
+  },
+  {
+    "id": "prod_004",
+    "name": "Party Favor Bags",
+    "category": "Party Supplies",
+    "tags": [
+      "birthday",
+      "party",
+      "favors",
+      "goodie bags"
+    ],
+    "description": "Adorable party favor bags for birthday celebrations with small toys and treats",
+    "price": 15.99,
+    "stock": 75,
+    "age_group": "kids",
+    "occasion": "birthday",
+    "attributes": {
+      "quantity": 12,
+      "age_range": "3-10",
+      "contents": "toys, stickers, candy"
+    }
+  },
+  {
+    "id": "prod_005",
+    "name": "Birthday Photo Booth Props",
+    "category": "Entertainment",
+    "tags": [
+      "birthday",
+      "photo",
+      "props",
+      "entertainment"
+    ],
+    "description": "Fun photo booth props and accessories for birthday party entertainment",
+    "price": 24.99,
+    "stock": 25,
+    "age_group": "all",
+    "occasion": "birthday",
+    "attributes": {
+      "pieces": 20,
+      "themes": [
+        "birthday",
+        "celebration"
+      ],
+      "material": "cardboard"
+    }
+  },
+  {
+    "id": "prod_006",
+    "name": "Birthday Party Invitations",
+    "category": "Stationery",
+    "tags": [
+      "birthday",
+      "invitations",
+      "party",
+      "stationery"
+    ],
+    "description": "Beautiful birthday party invitation cards with RSVP information",
+    "price": 12.99,
+    "stock": 200,
+    "age_group": "all",
+    "occasion": "birthday",
+    "attributes": {
+      "quantity": 25,
+      "design": "customizable",
+      "envelopes": "included"
+    }
+  },
+  {
+    "id": "prod_007",
+    "name": "Birthday Party Games Set",
+    "category": "Entertainment",
+    "tags": [
+      "birthday",
+      "games",
+      "party",
+      "activities"
+    ],
+    "description": "Collection of fun birthday party games and activities for all ages",
+    "price": 34.99,
+    "stock": 40,
+    "age_group": "all",
+    "occasion": "birthday",
+    "attributes": {
+      "games": 8,
+      "players": "4-20",
+      "duration": "2-3 hours"
+    }
+  },
+  {
+    "id": "prod_008",
+    "name": "Birthday Party Tableware Set",
+    "category": "Kitchen & Dining",
+    "tags": [
+      "birthday",
+      "tableware",
+      "party",
+      "dining"
+    ],
+    "description": "Complete birthday party tableware set with plates, cups, and utensils",
+    "price": 18.99,
+    "stock": 60,
+    "age_group": "all",
+    "occasion": "birthday",
+    "attributes": {
+      "pieces": 24,
+      "material": "disposable",
+      "theme": "birthday celebration"
+    }
+  }
+]
